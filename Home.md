@@ -6,6 +6,8 @@ The first version is in portuguese.
 
 Pictures of the app:
 
-![](pic1)
+[ScreenShot 01](https://github.com/jleandrol/androidBrainTraining/blob/master/Screenshot_2016-03-29-21-09-07.png)
 
-![](pic2)
+[ScreenShot 02](https://github.com/jleandrol/androidBrainTraining/blob/master/Screenshot_2016-03-29-21-09-39.png)
+
+![Screen 01](https://github.com/jleandrol/androidBrainTraining/blob/master/Screenshot_2016-03-29-21-09-39.png)
